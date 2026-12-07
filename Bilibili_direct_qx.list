@@ -1,0 +1,11 @@
+# Bilibili 直连分流（QX）
+# 用法：QX → 分流 → 引用 → 粘贴下方链接导入
+# 作用：B 站视频、图片流量直连，不走代理节点
+# 链接：https://raw.githubusercontent.com/laofei1023/qx-rules/main/Bilibili_direct_qx.list
+host-suffix, bilibili.com, direct
+host-suffix, bilivideo.com, direct
+host-suffix, biliapi.com, direct
+host-suffix, hdslb.com, direct
+host-suffix, acgvideo.com, direct
+host-suffix, biliimg.com, direct
+host-suffix, bilibili.tv, direct
